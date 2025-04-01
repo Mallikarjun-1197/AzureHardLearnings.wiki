@@ -1,0 +1,2 @@
+DefaultAzureCredential : 
+A class in the Azure Identity client library that simplifies authentication across Azure services. It automatically tries multiple authentication methods in a predefined order, making it ideal for local development, testing, and production environments.
